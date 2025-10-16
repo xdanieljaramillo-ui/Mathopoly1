@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mathopoly</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+  body{margin:0;font-family:'Poppins',sans-serif;background:#f0f8f9;color:#111;line-height:1.6}
+  
+  /* Navbar */
+  nav{
+    position:fixed;top:0;left:0;width:100%;
+    background:linear-gradient(90deg,#3ba9e0,#6be2b9);
+    padding:12px 20px;z-index:1000;
+    display:flex;justify-content:space-between;align-items:center;
+    color:#fff;box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  }
+  nav h1{margin:0;font-size:18px;font-weight:600;}
+  nav a{color:#fff;text-decoration:none;margin:0 10px;font-weight:500;}
+  nav a:hover{text-decoration:underline;}
+
+  main{padding:100px 20px 40px;}
+
+  /* Workspace */
+  .workspace{
+    width:100%;height:60vh;
+    border:3px dashed #3ba9e0;
+    border-radius:15px;
+    background:#fff;
+    position:relative;overflow:hidden;
+    margin-bottom:50px;
+    display:flex;justify-content:center;align-items:center;
+    color:#888;font-size:18px;
+  }
+  .draggable{position:absolute;max-width:280px;max-height:280px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.15);cursor:grab;user-select:none}
+  .draggable:active{cursor:grabbing}
+
+  /* Secciones */
+  section{padding:50px 20px;margin-bottom:30px;border-radius:15px;}
+  section:nth-child(even){background:#ffffff;}
+  section:nth-child(odd){background:#e9fdf5;}
+  
+  h2{
+    font-size:24px;margin-bottom:20px;text-align:center;
+    background:linear-gradient(90deg,#3ba9e0,#6be2b9);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    font-weight:600;
+  }
+  .card{
+    max-width:900px;margin:0 auto;background:#fff;
+    padding:20px 25px;border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  }
+  ul{margin:0;padding-left:20px}
+  ul li{margin-bottom:8px;}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h1>Mathopoly</h1>
+  <div>
+    <a href="#tema">Tema</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#reglas">Reglas</a>
+    <a href="#materiales">Materiales</a>
+    <a href="#beneficios">Beneficios</a>
+  </div>
+</nav>
+
+<main>
+  <!-- Área de arrastrar imágenes -->
+  <div id="workspace" class="workspace" style="position:relative;overflow:hidden;">
+  <!-- Imagen grande de fondo -->
+  <img src="https://www.conmishijos.com/uploads/ninos/juegos-mesa-ninos-g.jpg"
+       alt="Juego de mesa para niños"
+       style="
+         position:absolute;
+         inset:0;
+         width:100%;
+         height:100%;
+         object-fit:cover;
+         border-radius:15px;
+         z-index:0;
+       ">
+  </div>
+
+  <!-- Secciones -->
+  <section id="tema">
+    <h2>TEMA</h2>
+    <div class="card">
+      <p>Solución de problemas matemáticos.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>NOMBRE Y TÍTULO</h2>
+    <div class="card">
+      <p><strong>Nombre:</strong> Mathopoly.</p>
+      <p><strong>Título:</strong> Solución de problemas con temas fundamentales según el nivel escolar.</p>
+    </div>
+  </section>
+
+  <section id="objetivos">
+    <h2>OBJETIVO GENERAL</h2>
+    <div class="card">
+      <p>Fortalecer el aprendizaje de las matemáticas de una forma divertida, permitiendo que los jugadores practiquen operaciones básicas mientras desarrollan su agilidad mental, concentración y pensamiento lógico.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>OBJETIVOS ESPECÍFICOS</h2>
+    <div class="card">
+      <ul>
+        <li>Aplicar las operaciones básicas de suma, resta, multiplicación y división mediante diferentes retos dentro del juego, con el propósito de reforzar los conocimientos matemáticos adquiridos en el aula.</li>
+        <li>Desarrollar la agilidad mental y la concentración a través de actividades lúdicas y ejercicios dinámicos, para mejorar la precisión y rapidez en la resolución de cálculos.</li>
+        <li>Fomentar el pensamiento lógico y el trabajo en equipo por medio de desafíos colaborativos, con el fin de promover un aprendizaje significativo y participativo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="reglas">
+    <h2>REGLAS</h2>
+    <div class="card">
+      <ul>
+        <li>Cada jugador elige una ficha y la coloca en la casilla de inicio.</li>
+        <li>Se lanza un dado para avanzar.</li>
+        <li>En cada casilla hay un reto matemático.</li>
+        <li>Si lo resuelve bien, se queda en esa casilla.</li>
+        <li>Si lo resuelve mal, retrocede 1 casilla.</li>
+        <li>Cada turno dura máximo 3 minutos (reloj de arena).</li>
+        <li>Gana quien llegue primero a la meta.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="materiales">
+    <h2>MATERIALES</h2>
+    <div class="card">
+      <ul>
+        <li>Un tablero diseñado con casillas.</li>
+        <li>Fichas de colores.</li>
+        <li>Un dado.</li>
+        <li>Tarjetas con ejercicios matemáticos.</li>
+        <li>Reloj de arena.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>DESCRIPCIÓN</h2>
+    <div class="card">
+      <p>Camino Matemático es un juego de mesa educativo en el que los participantes avanzan por un tablero resolviendo problemas y operaciones matemáticas. El objetivo es llegar a la meta fortaleciendo las habilidades numéricas de una forma divertida.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>POBLACIÓN OBJETIVO</h2>
+    <div class="card">
+      <p>Niños y jóvenes en edad escolar que necesitan reforzar los conocimientos básicos de matemáticas (suma, resta, multiplicación y división).</p>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <h2>BENEFICIOS</h2>
+    <div class="card">
+      <ul>
+        <li>Favorece el aprendizaje significativo de las matemáticas.</li>
+        <li>Promueve la interacción social y el trabajo en equipo.</li>
+        <li>Estimula la concentración, la memoria y la lógica.</li>
+        <li>Hace que el aprendizaje sea divertido y motivador.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>CONCLUSIONES</h2>
+    <div class="card">
+      <p>El proyecto Camino Matemático permite que los estudiantes aprendan y practiquen operaciones básicas a través de un juego dinámico, fomentando el gusto por las matemáticas y mejorando sus habilidades de pensamiento lógico.</p>
+    </div>
+  </section>
+</main>
+
+<script>
+const workspace = document.getElementById('workspace');
+let zIndexCounter = 10;
+
+function makeDraggable(img){
+  img.classList.add('draggable');
+  img.style.left = (10 + Math.random()*100) + 'px';
+  img.style.top  = (10 + Math.random()*60) + 'px';
+  img.style.zIndex = ++zIndexCounter;
+  workspace.appendChild(img);
+
+  let offsetX=0, offsetY=0;
+  img.addEventListener('pointerdown', e=>{
+    img.setPointerCapture(e.pointerId);
+    offsetX = e.clientX - img.getBoundingClientRect().left;
+    offsetY = e.clientY - img.getBoundingClientRect().top;
+    img.style.zIndex = ++zIndexCounter;
+  });
+  img.addEventListener('pointermove', e=>{
+    if(e.buttons===0) return;
+    const ws = workspace.getBoundingClientRect();
+    let x = e.clientX - ws.left - offsetX;
+    let y = e.clientY - ws.top  - offsetY;
+    img.style.left = x+"px";
+    img.style.top  = y+"px";
+  });
+  img.addEventListener('pointerup', e=>{
+    try{ img.releasePointerCapture(e.pointerId);}catch(_){}
+  });
+  img.addEventListener('dblclick', ()=>img.remove());
+}
+
+workspace.addEventListener('dragover', e=>e.preventDefault());
+workspace.addEventListener('drop', e=>{
+  e.preventDefault();
+  for(const file of e.dataTransfer.files){
+    if(!file.type.startsWith("image/")) continue;
+    const reader=new FileReader();
+    reader.onload=ev=>{
+      const img=new Image();
+      img.src=ev.target.result;
+      makeDraggable(img);
+    };
+    reader.readAsDataURL(file);
+  }
+});
+</script>
+</body>
+</html>
+
+
